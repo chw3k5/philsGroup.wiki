@@ -107,13 +107,13 @@ Note: this is the site that hosts the FiskCubeCat code and this wiki that you ar
 **IDE theme:** _Darcula_, **Editor colors and fonts:** _Monokai_.
 
 
-## Step 5: Getting The Fisk CubeSat code from GitHub.
+## Step 5: Getting The philsGroup code from GitHub.
 
 5.1 Launch PyCharm and select _Check out From Version Control_ and from the drop down menu select _GitHub_.
 
 5.2 Change **Auth Type:** to password and enter the user name and password that you registered and confirmed in step 3. 
 
-5.3 For the **Git Repository ULR** carefully cut-and-paste _https://github.com/chw3k5/fiskCubeSat.git_. The other test boxes should look like **Parent Directory:** _C:\Users\my username\PycharmProjects_, and **Directory Name:** _fiskCubeSat_
+5.3 For the **Git Repository ULR** carefully cut-and-paste _https://github.com/chw3k5/philsGroup.git_. The other test boxes should look like **Parent Directory:** _C:\Users\my username\PycharmProjects_, and **Directory Name:** _philsGroup_
 
 5.4 Click on _Clone_
 
@@ -121,9 +121,9 @@ Note: this is the site that hosts the FiskCubeCat code and this wiki that you ar
 
 5.6 In the lower-left of the PyCharm Window, click on the small square icon. This pops up short cuts to some of the many development features for PyCharm
 
-5.7 In the left side of the window click on _project_ to expand the directory structure of the Fisk CubeSat code repository.
+5.7 In the left side of the window click on _project_ to expand the directory structure of the philsGroup code repository.
 
-5.8 Expand the directory structure by clicking on the clicking on the triangle to the left of _fiskCubeSat_ and select a _.py_ file to open.
+5.8 Expand the directory structure by clicking on the clicking on the triangle to the left of _philsGroup_ and select a _.py_ file to open.
 
 # Python Installation 
 
